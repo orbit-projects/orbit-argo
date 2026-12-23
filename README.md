@@ -80,5 +80,6 @@ python -m build
 
 This project is alpha. The local test suite uses fake HTTP transports and does not establish
 compatibility with a live Argo CD server. See the [roadmap](ROADMAP.md) for release gates.
+The package supports Python 3.11 through 3.14.
 
 Licensed under Apache-2.0.
