@@ -1,0 +1,22 @@
+# orbit-argo documentation
+
+Start with the [package README](../README.md) for installation and the implemented API surface.
+
+## Technical guides
+
+- [Architecture and API boundary](architecture/overview.md)
+- [Architecture decision records](architecture/adr/README.md)
+- [Operations and Argo CD RBAC](operations/README.md)
+- [Security guidance](security/overview.md)
+- [Development and validation](development/README.md)
+- [Release process](releases/README.md)
+
+## Project policies
+
+- [Contributing](../CONTRIBUTING.md)
+- [Governance](../GOVERNANCE.md)
+- [Security reporting](../SECURITY.md)
+- [Code of Conduct](../CODE_OF_CONDUCT.md)
+- [Maintainers](../MAINTAINERS.md)
+- [Roadmap](../ROADMAP.md)
+- [Apache-2.0 license](../LICENSE)
