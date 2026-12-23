@@ -1,0 +1,27 @@
+name: Bug report
+description: Report reproducible behavior in orbit-argo.
+body:
+  - type: markdown
+    attributes:
+      value: Do not include tokens, repository credentials, customer data, or private endpoint details.
+  - type: input
+    id: version
+    attributes:
+      label: Package version or commit
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include expected and actual behavior. Replace all credentials and names with safe placeholders.
+      render: python
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python and Argo CD versions
+      description: Include the version and relevant auth mode, never secret values.
+    validations:
+      required: true

@@ -1,0 +1,22 @@
+name: Feature proposal
+description: Propose a capability or improvement for orbit-argo.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem and outcome
+    validations:
+      required: true
+  - type: textarea
+    id: api
+    attributes:
+      label: Argo CD API and RBAC boundary
+      description: Identify the upstream route, its effects, permissions, and supported server versions.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Failure, security, and compatibility behavior
+    validations:
+      required: true
