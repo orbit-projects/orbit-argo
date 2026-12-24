@@ -4,8 +4,11 @@
 list and inspect Applications and can explicitly request an Application sync. It does not install
 Argo CD, build manifests, or run an Argo controller.
 
+The package has not been published to PyPI. From the Orbit workspace root, install the local
+checkout in editable mode:
+
 ```bash
-python -m pip install orbit-argo
+python -m pip install -e ./orbit-argo
 ```
 
 ## Connect and inspect
